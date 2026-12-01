@@ -1,13 +1,13 @@
 # Hi, I'm Rohan 👋
 
-**Data engineer building data platforms and ML systems that run in production.** Senior Consultant, Data Engineering at Capgemini (Insights & Data), based in Mumbai.
+**Data & ML engineer from Mumbai.** I build the pipelines, models and AI services that sit behind real products. I care as much about *why* a system should exist as *how* to build it.
 
 - I lead two data teams (9 engineers) running **PySpark on Databricks at 500M+ events a day**, and cut the platform's compute cost by **28%**.
 - I took a recommendation model to production at **sub-50 ms P99 latency**, with a feature store and MLflow drift monitoring.
 - I built an **Azure RAG service** that raised throughput by **45%**.
 - Earlier, I built risk models on **100K+ US health-insurance claims**.
 
-Currently preparing for **CFA Level 1**, because I want to bring data and ML engineering to finance.
+Currently preparing for **CFA Level 1**, because the problems I find most interesting sit where data meets markets.
 
 ---
 
@@ -31,6 +31,15 @@ Every project has tests, CI and a README that explains the design choices and th
 ### Certifications
 
 Databricks Certified Data Engineer · Microsoft Power BI Data Analyst (PL-300) · Certified Scrum Product Owner (CSPO)
+
+### Beyond the code
+
+- 📈 **Markets and geoeconomics.** Following how interest rates, trade and policy move money around the world.
+- 🌍 **Geopolitics.** Usually reading about why a map looks the way it does.
+- 🎬 **Thrillers.** The twistier the plot, the better.
+- 🏏 **Sports**, and a **lean-fitness** routine I actually stick to.
+- 🧭 **Product thinking.** I'm happiest when the data work changes a decision someone makes.
+- ✈️ **Travel.** Collecting cities, food and stories.
 
 ### Get in touch
 
