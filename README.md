@@ -9,12 +9,4 @@ Data engineer from Mumbai. I mostly work with Spark and Databricks, and lately a
 - **[customer-churn-predictor](https://github.com/RohanKnows/customer-churn-predictor)**: churn model on the IBM telco dataset. Logistic regression ended up as good as random forest, so I went with that.
 - **[google-monitor](https://github.com/RohanKnows/google-monitor)**: small uptime checker in Node, weekend project.
 
-### Currently
-
-Preparing for CFA Level 1. Planning a credit risk project next.
-
-### Other stuff I like
-
-Thriller movies, finance, geopolitics, sports, staying fit, travelling.
-
 rohanchatrath1@gmail.com
