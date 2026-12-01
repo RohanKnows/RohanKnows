@@ -23,10 +23,10 @@ Every project has tests, CI and a README that explains the design choices and th
 
 ### Tools I use
 
-**Data engineering:** PySpark · Databricks · Delta Lake · Airflow · Snowflake · SQL
-**ML & GenAI:** scikit-learn · MLflow · feature stores · sentence-transformers · LangChain · RAG
-**Cloud & delivery:** Azure · Docker · GitHub Actions · Git
-**Analytics:** Power BI · Python (pandas, NumPy)
+- **Data engineering:** PySpark · Databricks · Delta Lake · Airflow · Snowflake · SQL
+- **ML & GenAI:** scikit-learn · MLflow · feature stores · sentence-transformers · LangChain · RAG
+- **Cloud & delivery:** Azure · Docker · GitHub Actions · Git
+- **Analytics:** Power BI · Python (pandas, NumPy)
 
 ### Certifications
 
