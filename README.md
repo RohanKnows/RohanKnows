@@ -1,40 +1,20 @@
-# Hey, I'm Rohan 👋
+## Rohan Chatrath
 
-I like turning messy data into something people can actually decide with: pipelines that don't break at 3 a.m., models that hold up on unseen data, and AI that admits when it doesn't know.
+Data engineer from Mumbai. I mostly work with Spark and Databricks, and lately a lot with ML and LLM stuff.
 
-Mumbai-based. Curious about markets, maps and good plot twists.
+### Projects
 
----
+- **[nyc-taxi-lakehouse](https://github.com/RohanKnows/nyc-taxi-lakehouse)**: Spark + Delta Lake pipeline on the NYC taxi data. Around 3% of the trips are junk (0 miles, negative fares etc.), so they get moved to a separate table with the reason instead of being dropped.
+- **[enterprise-rag-engine](https://github.com/RohanKnows/enterprise-rag-engine)**: Q&A over policy documents, with sources. Tried hybrid search and it did worse than normal semantic search on my test questions, so I kept the simpler one.
+- **[customer-churn-predictor](https://github.com/RohanKnows/customer-churn-predictor)**: churn model on the IBM telco dataset. Logistic regression ended up as good as random forest, so I went with that.
+- **[google-monitor](https://github.com/RohanKnows/google-monitor)**: small uptime checker in Node, weekend project.
 
-### 🔨 Things I've built
+### Currently
 
-**[nyc-taxi-lakehouse](https://github.com/RohanKnows/nyc-taxi-lakehouse).** Three million taxi trips a month, and about 3% of them are nonsense: zero-mile rides, negative fares, trips that end before they start. This pipeline catches every bad row, records *why* it was rejected, and refuses to update the dashboards if the data looks wrong.
-`PySpark` `Delta Lake` `data quality`
+Preparing for CFA Level 1. Planning a credit risk project next.
 
-**[enterprise-rag-engine](https://github.com/RohanKnows/enterprise-rag-engine).** A Q&A assistant over company policies that cites its sources and says "I couldn't find this" instead of making things up. The fun part was the evaluation: the fancy hybrid search everyone recommends lost to plain semantic search on my own test set.
-`RAG` `embeddings` `evaluation`
+### Other stuff I like
 
-**[customer-churn-predictor](https://github.com/RohanKnows/customer-churn-predictor).** Which telecom customers are about to leave? The simplest model (logistic regression) beat the ensembles, and calling just the riskiest fifth of customers would reach half the people about to churn.
-`scikit-learn` `MLflow` `drift monitoring`
+Thriller movies, finance, geopolitics, sports, staying fit, travelling.
 
-**[google-monitor](https://github.com/RohanKnows/google-monitor).** A tiny uptime tracker. A weekend side project in Node.js.
-
-### 💡 Things I've learned building them
-
-- **Measure before you believe.** Half the "best practices" I tried didn't help on my data.
-- **Don't silently drop bad data.** Quarantine it, count it, and fix the source.
-- **The re-run test:** if running a pipeline twice changes the answer, it isn't production-ready.
-- **A model nobody can explain rarely gets used.**
-
-### 🧭 Right now
-
-- Studying for **CFA Level 1**, because finance is where I want my data skills to land.
-- Next build: a **credit-risk scorecard**, the classic banking model, done properly.
-
-### 🎬 Off the keyboard
-
-Thriller films (the twistier the better) · markets and geoeconomics · geopolitics · sports · lean fitness · thinking about products · travelling whenever I can.
-
----
-
-📫 rohanchatrath1@gmail.com
+rohanchatrath1@gmail.com
