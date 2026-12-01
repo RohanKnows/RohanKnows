@@ -15,7 +15,7 @@ Currently preparing for **CFA Level 1**, because I want to bring data and ML eng
 
 | Project | What it shows | Result |
 |---|---|---|
-| [**nyc-taxi-lakehouse**](https://github.com/RohanKnows/nyc-taxi-lakehouse) | PySpark + Delta Lake medallion pipeline on ~3M NYC taxi trips a month: schema contracts, quarantine table, data-quality gate, MERGE upserts | Idempotent re-runs checked in CI on real data ([run report](https://github.com/RohanKnows/nyc-taxi-lakehouse/blob/main/reports/run_report.md)) |
+| [**nyc-taxi-lakehouse**](https://github.com/RohanKnows/nyc-taxi-lakehouse) | PySpark + Delta Lake medallion pipeline on ~3M NYC taxi trips a month: schema contracts, quarantine table, data-quality gate, MERGE upserts | 2.96M trips → 2.87M valid, 3.25% quarantined with reasons, identical on re-run ([run report](https://github.com/RohanKnows/nyc-taxi-lakehouse/blob/main/reports/run_report.md)) |
 | [**enterprise-rag-engine**](https://github.com/RohanKnows/enterprise-rag-engine) | Policy Q&A with cited answers and abstention. Dense vs BM25 vs hybrid retrieval compared on a labelled question set | Right section in top 3 for 48/48 questions (Hit@3 1.00, MRR 0.91) |
 | [**customer-churn-predictor**](https://github.com/RohanKnows/customer-churn-predictor) | End-to-end ML on 7,043 telecom customers: leak-free pipeline, CV model selection, drift monitoring (PSI), MLflow | ROC-AUC 0.845 on held-out data. Contacting the riskiest 20% reaches 50% of churners |
 
