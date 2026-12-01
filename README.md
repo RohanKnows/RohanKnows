@@ -1,46 +1,40 @@
-# Hi, I'm Rohan 👋
+# Hey, I'm Rohan 👋
 
-**Data & ML engineer from Mumbai.** I build the pipelines, models and AI services that sit behind real products. I care as much about *why* a system should exist as *how* to build it.
+I like turning messy data into something people can actually decide with: pipelines that don't break at 3 a.m., models that hold up on unseen data, and AI that admits when it doesn't know.
 
-- I lead two data teams (9 engineers) running **PySpark on Databricks at 500M+ events a day**, and cut the platform's compute cost by **28%**.
-- I took a recommendation model to production at **sub-50 ms P99 latency**, with a feature store and MLflow drift monitoring.
-- I built an **Azure RAG service** that raised throughput by **45%**.
-- Earlier, I built risk models on **100K+ US health-insurance claims**.
-
-Currently preparing for **CFA Level 1**, because the problems I find most interesting sit where data meets markets.
+Mumbai-based. Curious about markets, maps and good plot twists.
 
 ---
 
-### Featured projects
+### 🔨 Things I've built
 
-| Project | What it shows | Result |
-|---|---|---|
-| [**nyc-taxi-lakehouse**](https://github.com/RohanKnows/nyc-taxi-lakehouse) | PySpark + Delta Lake medallion pipeline on ~3M NYC taxi trips a month: schema contracts, quarantine table, data-quality gate, MERGE upserts | 2.96M trips → 2.87M valid, 3.25% quarantined with reasons, identical on re-run ([run report](https://github.com/RohanKnows/nyc-taxi-lakehouse/blob/main/reports/run_report.md)) |
-| [**enterprise-rag-engine**](https://github.com/RohanKnows/enterprise-rag-engine) | Policy Q&A with cited answers and abstention. Dense vs BM25 vs hybrid retrieval compared on a labelled question set | Right section in top 3 for 48/48 questions (Hit@3 1.00, MRR 0.91) |
-| [**customer-churn-predictor**](https://github.com/RohanKnows/customer-churn-predictor) | End-to-end ML on 7,043 telecom customers: leak-free pipeline, CV model selection, drift monitoring (PSI), MLflow | ROC-AUC 0.845 on held-out data. Contacting the riskiest 20% reaches 50% of churners |
+**[nyc-taxi-lakehouse](https://github.com/RohanKnows/nyc-taxi-lakehouse).** Three million taxi trips a month, and about 3% of them are nonsense: zero-mile rides, negative fares, trips that end before they start. This pipeline catches every bad row, records *why* it was rejected, and refuses to update the dashboards if the data looks wrong.
+`PySpark` `Delta Lake` `data quality`
 
-Every project has tests, CI and a README that explains the design choices and their limits.
+**[enterprise-rag-engine](https://github.com/RohanKnows/enterprise-rag-engine).** A Q&A assistant over company policies that cites its sources and says "I couldn't find this" instead of making things up. The fun part was the evaluation: the fancy hybrid search everyone recommends lost to plain semantic search on my own test set.
+`RAG` `embeddings` `evaluation`
 
-### Tools I use
+**[customer-churn-predictor](https://github.com/RohanKnows/customer-churn-predictor).** Which telecom customers are about to leave? The simplest model (logistic regression) beat the ensembles, and calling just the riskiest fifth of customers would reach half the people about to churn.
+`scikit-learn` `MLflow` `drift monitoring`
 
-- **Data engineering:** PySpark · Databricks · Delta Lake · Airflow · Snowflake · SQL
-- **ML & GenAI:** scikit-learn · MLflow · feature stores · sentence-transformers · LangChain · RAG
-- **Cloud & delivery:** Azure · Docker · GitHub Actions · Git
-- **Analytics:** Power BI · Python (pandas, NumPy)
+**[google-monitor](https://github.com/RohanKnows/google-monitor).** A tiny uptime tracker. A weekend side project in Node.js.
 
-### Certifications
+### 💡 Things I've learned building them
 
-Databricks Certified Data Engineer · Microsoft Power BI Data Analyst (PL-300) · Certified Scrum Product Owner (CSPO)
+- **Measure before you believe.** Half the "best practices" I tried didn't help on my data.
+- **Don't silently drop bad data.** Quarantine it, count it, and fix the source.
+- **The re-run test:** if running a pipeline twice changes the answer, it isn't production-ready.
+- **A model nobody can explain rarely gets used.**
 
-### Beyond the code
+### 🧭 Right now
 
-- 📈 **Markets and geoeconomics.** Following how interest rates, trade and policy move money around the world.
-- 🌍 **Geopolitics.** Usually reading about why a map looks the way it does.
-- 🎬 **Thrillers.** The twistier the plot, the better.
-- 🏏 **Sports**, and a **lean-fitness** routine I actually stick to.
-- 🧭 **Product thinking.** I'm happiest when the data work changes a decision someone makes.
-- ✈️ **Travel.** Collecting cities, food and stories.
+- Studying for **CFA Level 1**, because finance is where I want my data skills to land.
+- Next build: a **credit-risk scorecard**, the classic banking model, done properly.
 
-### Get in touch
+### 🎬 Off the keyboard
+
+Thriller films (the twistier the better) · markets and geoeconomics · geopolitics · sports · lean fitness · thinking about products · travelling whenever I can.
+
+---
 
 📫 rohanchatrath1@gmail.com
